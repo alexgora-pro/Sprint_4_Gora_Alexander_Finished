@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE module PUBLIC "-//Google Inc.//DTD Google Web Toolkit 2.11.0//EN"
+    "https://www.gwtproject.org/doctype/2.11.0/gwt-module.dtd">
+<module>
+    <source path="" />
+
+    <!-- Рефлексия для GWT сборки -->
+    <extend-configuration-property name="gdx.reflect.include"
+        value="pro.alexgora.GameInfo" />
+    <extend-configuration-property name="gdx.reflect.include"
+        value="pro.alexgora.MyGdxGameV1" />
+
+    <!-- Путь к ассетам для HTML версии -->
+    <set-configuration-property name="gdx.assetpath" value="../assets" />
+</module>
